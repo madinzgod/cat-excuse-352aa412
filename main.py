@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
 """The Funniest One-Line Excuse Your Cat Gave for Knocking It Over.
 
-Angle v3, stronger than the promotion:
-- A staring contest the human never saw: hours of eye contact
-  from the edge makes the object the aggressor, not the cat.
-- "Accepted its resignation" is the twist — the cat as a calm
-  manager signing off a departure the object chose itself.
+Angle v4, stronger than the resignation:
+- Blame lands on the human with evidence: three inches from
+  the edge, then off to work — the setup was already a fall.
+- "Finished the sentence you started" makes the cat the editor
+  completing the human's own unfinished intention.
 """
 
 import os
 from pathlib import Path
 
 # One line, cat's own voice, deliberately unrepentant.
-LINE = "It was staring at me from the edge for hours. I simply accepted its resignation."
+LINE = "You left it three inches from the edge and went to work. I finished the sentence you started."
 
 
 def write_entry() -> Path:
