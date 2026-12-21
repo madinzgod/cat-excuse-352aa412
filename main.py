@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
 """The Funniest One-Line Excuse Your Cat Gave for Knocking It Over.
 
-Angle v5, strongest — a grudge with a history:
-- Two years of the mug watching the litter box: specific,
-  humiliating, and impossible to argue with. The cat kept score.
-- "Settled accounts" reframes revenge as bookkeeping — cold,
-  final, zero remorse. The most quotable of the five.
+Angle v6 attempt — sunbeam plus ex's cologne:
+- Two concrete offences, territory and smell, stacked so the
+  knock reads as housekeeping, not mischief.
+- "What the house needed" casts the cat as the only adult
+  willing to act. Attempted against the daily cap.
 """
 
 import os
 from pathlib import Path
 
 # One line, cat's own voice, deliberately unrepentant.
-LINE = "That mug has watched me use the litter box for two years. Today, we settled accounts."
+LINE = "It was blocking my sunbeam and smelled like your ex's cologne. I did what the house needed."
 
 
 def write_entry() -> Path:
