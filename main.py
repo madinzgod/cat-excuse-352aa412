@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
 """The Funniest One-Line Excuse Your Cat Gave for Knocking It Over.
 
-Angle v4, stronger than the resignation:
-- Blame lands on the human with evidence: three inches from
-  the edge, then off to work — the setup was already a fall.
-- "Finished the sentence you started" makes the cat the editor
-  completing the human's own unfinished intention.
+Angle v5, strongest — a grudge with a history:
+- Two years of the mug watching the litter box: specific,
+  humiliating, and impossible to argue with. The cat kept score.
+- "Settled accounts" reframes revenge as bookkeeping — cold,
+  final, zero remorse. The most quotable of the five.
 """
 
 import os
 from pathlib import Path
 
 # One line, cat's own voice, deliberately unrepentant.
-LINE = "You left it three inches from the edge and went to work. I finished the sentence you started."
+LINE = "That mug has watched me use the litter box for two years. Today, we settled accounts."
 
 
 def write_entry() -> Path:
