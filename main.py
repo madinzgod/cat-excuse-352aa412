@@ -1,20 +1,19 @@
 #!/usr/bin/env python3
 """The Funniest One-Line Excuse Your Cat Gave for Knocking It Over.
 
-Angle, sharpened on revision:
-- First read: a flat denial. "It fell." No apology, no panic.
-- Twist: the cat promotes itself to the last honest witness, and
-  demotes gravity to a clerk who has already filed the paperwork —
-  so the case is closed before the human can even accuse.
-- Concrete beats stock: no "testing physics", no "table started it";
-  the bureaucratic paperwork image is the quotable hook.
+Angle v2, stronger than the paperwork denial:
+- The cat does not deny the fall; it rebrands it as a promotion,
+  which is more unrepentant than pretending nothing happened.
+- "Beneath me properly" lands the hierarchy joke in the last
+  three words — the floor is where everything belongs relative
+  to the cat, and the object has finally been filed correctly.
 """
 
 import os
 from pathlib import Path
 
 # One line, cat's own voice, deliberately unrepentant.
-LINE = "It fell. I was merely the last honest thing to touch it before gravity filed the paperwork."
+LINE = "I didn't knock it over. I promoted it to the floor, where it can finally be beneath me properly."
 
 
 def write_entry() -> Path:
