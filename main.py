@@ -1,18 +1,20 @@
 #!/usr/bin/env python3
 """The Funniest One-Line Excuse Your Cat Gave for Knocking It Over.
 
-Angle v6 attempt — sunbeam plus ex's cologne:
-- Two concrete offences, territory and smell, stacked so the
-  knock reads as housekeeping, not mischief.
-- "What the house needed" casts the cat as the only adult
-  willing to act. Attempted against the daily cap.
+Angle v7 — no witnesses:
+- Keeps v5's strongest concrete detail (two years of litter-box
+  surveillance by the mug) but replaces the settled-accounts
+  ending with a colder, more quotable motive.
+- "I don't do witnesses" is pure unrepentant cat: the knock was
+  not an accident or mischief, it was silencing the one object
+  that had seen too much. Shorter and sharper than v5/v6.
 """
 
 import os
 from pathlib import Path
 
 # One line, cat's own voice, deliberately unrepentant.
-LINE = "It was blocking my sunbeam and smelled like your ex's cologne. I did what the house needed."
+LINE = "That mug watched me use the litter box for two years. I don't do witnesses."
 
 
 def write_entry() -> Path:
