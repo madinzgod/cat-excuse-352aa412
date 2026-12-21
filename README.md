@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412/madinzgod/cat-excuse-352aa412/rank.svg)
 ![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412/madinzgod/cat-excuse-352aa412/reward.svg)
 
-Entry for the make.fun bounty: https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412
+Entry for the make.fun bounty: https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412
 
 A single deadpan line in the cat's own voice: no apology, a flat denial,
 then gravity cast as the bureaucrat who already filed the paperwork.
