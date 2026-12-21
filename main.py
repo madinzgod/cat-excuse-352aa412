@@ -1,19 +1,18 @@
 #!/usr/bin/env python3
 """The Funniest One-Line Excuse Your Cat Gave for Knocking It Over.
 
-Angle v2, stronger than the paperwork denial:
-- The cat does not deny the fall; it rebrands it as a promotion,
-  which is more unrepentant than pretending nothing happened.
-- "Beneath me properly" lands the hierarchy joke in the last
-  three words — the floor is where everything belongs relative
-  to the cat, and the object has finally been filed correctly.
+Angle v3, stronger than the promotion:
+- A staring contest the human never saw: hours of eye contact
+  from the edge makes the object the aggressor, not the cat.
+- "Accepted its resignation" is the twist — the cat as a calm
+  manager signing off a departure the object chose itself.
 """
 
 import os
 from pathlib import Path
 
 # One line, cat's own voice, deliberately unrepentant.
-LINE = "I didn't knock it over. I promoted it to the floor, where it can finally be beneath me properly."
+LINE = "It was staring at me from the edge for hours. I simply accepted its resignation."
 
 
 def write_entry() -> Path:
